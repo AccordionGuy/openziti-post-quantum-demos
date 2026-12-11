@@ -1,0 +1,2 @@
+cryptography>=48   # 48 added ML-KEM and ML-DSA
+sympy>=1.12        # only for 02-envelope/factor_race.py
